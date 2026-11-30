@@ -14,7 +14,7 @@ they're not sure.
 
 ## Why "iris"?
 
-Because I like the song. That's it, that's the reason.
+Because I like the song, "Iris" by the Goo Goo Dolls. That's it, that's the reason.
 
 If anyone at work asks, it stands for **Intelligent Routing & Integrated Skills**.
 
