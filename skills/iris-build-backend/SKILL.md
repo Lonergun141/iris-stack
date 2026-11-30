@@ -22,6 +22,8 @@ Then load what matches:
 | Sign-in, permissions, owned data, files, secrets, outside input | [security](references/security.md) |
 | Another system, a job, configuration, speed | [reliability](references/reliability.md) |
 | A status, approval, lifecycle or workflow | [state-machines](references/state-machines.md) |
+| Something developers call, run or set up | [dx](references/dx.md) |
+| Something AI agents call, or agent instructions and tooling | [ax](references/ax.md) |
 | Where code goes | [structure](references/structure.md) |
 | Code a second feature, module or service will use | [shared-code](references/shared-code.md) |
 | Moving or splitting anything | [move-safety](references/move-safety.md) |
@@ -101,6 +103,9 @@ its own feature checklist, answer that one and add only what it lacks.
    that show success and failure.
 9. **Speed:** bounded reads, right indexes, query count known.
 10. **Papers:** API docs, user docs and settings changed with the behaviour.
+11. **Experience:** for the person (UX), clear messages, quick answers, no lost work; for
+    the developer (DX), easy to call right and hard to call wrong; for an agent (AX), strict
+    input, small output, errors it can act on, safe to repeat.
 
 ## Before writing code
 

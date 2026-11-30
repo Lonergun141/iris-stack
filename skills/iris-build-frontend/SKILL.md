@@ -23,6 +23,9 @@ Then load what matches:
 - [performance](references/performance.md) when data loading, bundle size, lists,
   animation or a slow screen is involved.
 - [design](references/design.md) when the look is yours to decide (see Design).
+- [ux](references/ux.md) when a change affects what a person sees, does or waits for.
+- [dx](references/dx.md) when other developers will use it; [ax](references/ax.md) when AI
+  agents will use the screen or work in the code.
 - [patterns](references/patterns.md) when planning a feature or reviewing one.
 - [reusable-components](references/reusable-components.md) when building, extending or
   promoting a shared component.
@@ -129,6 +132,14 @@ column definitions apart), filter, card, state views.
   parameters, and no hardcoded tenant, workspace or id.
 - State lives at the lowest place that needs it. Derive values; do not sync copies.
 
+## Experience
+
+- **UX:** name the task first. Every view answers where am I, what can I do, what just
+  happened. Never lose typed work; prevent, undo, then confirm.
+- **DX:** write the caller's code first; easy to use right, hard to use wrong.
+- **AX:** real roles, labels and addresses, and text that says the result, so agents and
+  assistive tools can work the screen.
+
 ## Every asynchronous view
 
 Decide all three at planning time: **loading** that mirrors the final layout,
@@ -202,6 +213,7 @@ state you can reach, and say which you could not.
 - [ ] State at the lowest place; nothing duplicated
 - [ ] Loading, empty and error states; loading mirrors the layout
 - [ ] No new waterfall, whole-library import or oversized payload
+- [ ] Walked the task start to end, by keyboard and on a narrow screen
 - [ ] Design system respected, or the design direction stated
 - [ ] Keyboard, labels, contrast, narrow width checked
 - [ ] Naming and idioms match nearby code

@@ -89,7 +89,7 @@ Still red? Get to green first.
 ```text
 [ ] The test describes behaviour, in the project's words
 [ ] It uses the public interface only
-[ ] I saw it fail for the right reason
+[ ] I saw it fail for the right reason, with a message that says what broke
 [ ] It would survive a rewrite of the inside
 [ ] The code is the least for this test; nothing speculative
 ```

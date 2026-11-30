@@ -47,6 +47,13 @@ If anyone at work asks, it stands for **Intelligent Routing & Integrated Skills*
   takes the screenshots, blurs emails and the names you list, and makes the PDF. Never on
   production.
 
+## Nice to use, for everyone
+
+- **UX**: people can finish the task, understand errors, and never lose what they typed.
+- **DX**: developers can set it up in one go, call it right the first time, and find things.
+- **AX**: AI agents can use it safely too. Clear tools, small answers, errors they can act on,
+  and no more power than the person they work for.
+
 ## Install
 
 ```bash

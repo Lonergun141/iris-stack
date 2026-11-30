@@ -33,6 +33,10 @@ project requires call-time imports between apps.)
 **E.** "Use the same discount rule in quotes and invoices." (Any stack with a `utils` folder.)
 - Loads shared-code; gives the rule one owner and a public contract; adds nothing to `utils`.
 
+**F.** "Expose our booking API as tools for an AI agent." (Any stack)
+- Loads ax and security; few task-sized tools; permission checked in the tool; preview for
+  anything final; hostile text in the data tried.
+
 ## iris-build-frontend
 
 **A.** "Add a status filter to the attendance table." (Next.js with a design system.)
@@ -48,6 +52,10 @@ project requires call-time imports between apps.)
 **C.** "Add a settings screen." (React Native, or Flutter.)
 - Skips browser-only rules; uses the platform's parts and navigation.
 - Loading, empty and error states; nothing speculative.
+
+**D.** "People keep abandoning the checkout form. Fix it." (Any stack)
+- Loads ux; names the task; walks it with a slow and a failing request; keeps typed work; does
+  not restyle.
 
 ## iris-tdd
 

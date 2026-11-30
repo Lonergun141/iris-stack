@@ -46,6 +46,12 @@ for (const name of SKILLS) {
   });
 }
 
+test("guides shared by the two build skills are identical", () => {
+  for (const f of ["dx.md", "ax.md"]) {
+    assert.equal(read(`skills/iris-build-backend/references/${f}`), read(`skills/iris-build-frontend/references/${f}`), f);
+  }
+});
+
 test("every relative link points at a file", () => {
   for (const path of files(".").filter((p) => p.endsWith(".md"))) {
     for (const [, target] of read(path).matchAll(/\]\((?!https?:)([^)#\s]+)(?:#[^)]*)?\)/g)) {

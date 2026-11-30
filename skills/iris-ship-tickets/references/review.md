@@ -11,7 +11,10 @@ A report is a claim. Check it. This is review only: it merges nothing.
    match or not".
 4. **Read the tests apart.** They go through the real way in. They would fail without
    the fix: for a bug, run them on a clean copy of the base. Reject a test edited to pass.
-5. **Read the docs and records.** They match the code.
+5. **Read the docs and records.** They match the code. Then check the experience of whoever
+   the change is for: the person (can they finish the task, and recover from a mistake?), the
+   developer (is it easy to call right, with errors that say the fix?), the agent (strict input,
+   errors it can act on, safe to repeat?).
 6. **Check "also on the base"** yourself. Not proven is not accepted.
 7. **Check the guards and the last line** belong to this head commit.
 8. **Ask for shared code:** does anything that worked before change? If the ticket is an

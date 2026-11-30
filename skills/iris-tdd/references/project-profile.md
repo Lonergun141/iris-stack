@@ -63,6 +63,18 @@ Ask one short question, with the options you found, when:
 Do not ask about a fact the files already settle. With no user to ask, take the
 reversible choice, say which you took, and leave the rest undone.
 
+## Working with the user
+
+- Say what you will write before writing anywhere outside the repository in hand. Reading other
+  repositories must not change them.
+- Lead with the result. Plain words. Exact numbers. Say what you checked and what you did not.
+- One question at a time, with the options and your pick. No question whose answer is in the
+  files.
+- On long work, one short line at each stage: what is done, what is next, what is blocked.
+- If interrupted, stop at a safe point and say what is half-done. To resume, read the state
+  (branch, files, PR, ticket) instead of starting over.
+- Never call something done that was not run.
+
 ## Record
 
 When you had to ask, or searched for something every task will need, offer to
