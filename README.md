@@ -32,8 +32,8 @@ If anyone at work asks, it stands for **Intelligent Routing & Integrated Skills*
 ## What they actually do
 
 - **[iris-build-backend](skills/iris-build-backend/SKILL.md)**: builds backend services the
-  way you would if you weren't tired. APIs, business logic, databases, background jobs,
-  integrations, security and reliability, in clean small pieces and nothing you don't need.
+  way you would if you weren't tired. APIs, business logic, state machines, shared code,
+  databases, background jobs, integrations, security and reliability, in clean small pieces and nothing you don't need.
   A script checks the diff, because I don't trust anyone, me included.
 - **[iris-build-frontend](skills/iris-build-frontend/SKILL.md)**: searches before it builds.
   Reuses your components, makes new ones worth reusing, handles loading, empty and error,

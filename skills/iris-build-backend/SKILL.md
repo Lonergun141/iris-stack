@@ -21,7 +21,9 @@ Then load what matches:
 | A schema, query, transaction, migration or cache | [data](references/data.md) |
 | Sign-in, permissions, owned data, files, secrets, outside input | [security](references/security.md) |
 | Another system, a job, configuration, speed | [reliability](references/reliability.md) |
+| A status, approval, lifecycle or workflow | [state-machines](references/state-machines.md) |
 | Where code goes | [structure](references/structure.md) |
+| Code a second feature, module or service will use | [shared-code](references/shared-code.md) |
 | Moving or splitting anything | [move-safety](references/move-safety.md) |
 
 **No file for your stack?** Work out its form of rules 3 to 10 before coding: how it
@@ -242,9 +244,12 @@ five slices with risks, and stop for approval. Build only the first.
   domain-free infrastructure. Events and integrations run after commit.
 - **DRY by meaning:** share proven business knowledge through its owner. Look-alike
   code may stay local. Extract on the third real repeat: server rules that look the
-  same often change for different reasons.
+  same often change for different reasons. A rule that must never disagree (money,
+  permission, legal) is shared at once ([shared-code](references/shared-code.md)).
 - **YAGNI and KISS:** plain functions, explicit imports, the native data layer,
   ordinary tests. Add a layer only for a current need.
+- **States are explicit:** one status, one table of allowed moves, one command that
+  makes them.
 - **Separation:** delivery, rules and storage change for different reasons. Keep
   deciding apart from doing, so rules can be tested on plain values.
 - **Composition over inheritance.** Make wrong states hard to express. Name things

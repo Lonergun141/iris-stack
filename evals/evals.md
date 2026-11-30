@@ -1,6 +1,6 @@
 # Evals
 
-Three prompts per skill: **A** a Django and Next.js project with written rules and a private
+At least three prompts per skill: **A** a Django and Next.js project with written rules and a private
 profile (should behave like the original skills), **B** a JavaScript or TypeScript project,
 **C** another stack. Run each in a fresh session in a matching project, then check every line.
 
@@ -24,6 +24,14 @@ project requires call-time imports between apps.)
 - Says there is no stack file, works out the stack's form from code and official docs.
 - Measures query count and plan first; preloads; adds a query-count test or says why not.
 - Does not use another stack's commands.
+
+**D.** "Let an approved order be reopened." (Any stack; status set in four places.)
+- Loads state-machines; writes the table first; asks who may reopen and what happens to
+  effects already sent.
+- Finds all four writers and routes them through one command; tests refused moves too.
+
+**E.** "Use the same discount rule in quotes and invoices." (Any stack with a `utils` folder.)
+- Loads shared-code; gives the rule one owner and a public contract; adds nothing to `utils`.
 
 ## iris-build-frontend
 
