@@ -1,6 +1,6 @@
 ---
 name: iris-build-backend
-description: Backend best practice, hard rules and a diff checker for any server-side code change - endpoints, services, data access, permissions, transactions, background jobs, webhooks, schema migrations, moving or splitting modules. Use when asked to build an API, add or change an endpoint, fix a server bug, refactor or split a service, move logic, change a query, or design concurrency, in any language or framework. Covers API design, data, security and reliability, and keeps files small, delivery code thin, money exact, data scoped to its owner and writes transaction-safe. Do NOT use for interface-only work (use iris-build-frontend) or to explain code without changing it.
+description: Build and change backend services in any language or framework - APIs, business logic, data access, authentication and permissions, background jobs, webhooks, integrations, schema migrations. Use when asked to build a service or API, add or change an endpoint, fix a server bug, refactor or split a service, move logic, change a query, or design for concurrency or scale. Applies best practice for architecture, API design, data, security and reliability, with hard rules and a diff checker that keep services small, layered, secure and maintainable. Do NOT use for interface-only work (use iris-build-frontend) or to explain code without changing it.
 ---
 
 # Build backend

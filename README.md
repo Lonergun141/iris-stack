@@ -12,11 +12,17 @@ So I wrote it all down once, as skills. Now the agent does it, and I go get coff
 They work on any stack. They look at your project first, follow your rules, and ask when
 they're not sure.
 
+## Why "iris"?
+
+Because I like the song. That's it, that's the reason.
+
+If anyone at work asks, it stands for **Intelligent Routing & Integrated Skills**.
+
 ## What I got tired of
 
 | I was tired of... | So now I type |
 |---|---|
-| APIs that leak data, lose money to rounding, and grow forever | `/iris-build-backend` |
+| Backend services that start clean and turn into a mess | `/iris-build-backend` |
 | Rebuilding the same component, and pages that all look AI-made | `/iris-build-frontend` |
 | Finding out it was broken after shipping it | `/iris-tdd` |
 | Answering review comments one by one | `/iris-ready-pr` |
@@ -25,10 +31,10 @@ they're not sure.
 
 ## What they actually do
 
-- **[iris-build-backend](skills/iris-build-backend/SKILL.md)**: builds server code the way
-  you would if you weren't tired. Good APIs, safe data, permissions checked, small files,
-  nothing you don't need. A script checks the diff, because I don't trust anyone, me
-  included.
+- **[iris-build-backend](skills/iris-build-backend/SKILL.md)**: builds backend services the
+  way you would if you weren't tired. APIs, business logic, databases, background jobs,
+  integrations, security and reliability, in clean small pieces and nothing you don't need.
+  A script checks the diff, because I don't trust anyone, me included.
 - **[iris-build-frontend](skills/iris-build-frontend/SKILL.md)**: searches before it builds.
   Reuses your components, makes new ones worth reusing, handles loading, empty and error,
   keeps it fast, and respects your design system.
